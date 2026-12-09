@@ -7,7 +7,7 @@
 - **Booking**: Find available cars, compare packages and check the current price in the app before booking.
 - **Fuel**: Included on eligible trips. Check the selected package and partner-station instructions in the app.
 - **Parking**: Included in designated zones. The app shows permitted return areas; other parking may be chargeable.
-- **Insurance**: Basic insurance is included, with optional protection tiers. Excesses, conditions and exclusions apply; see the app and Section 8 of the Terms.
+- **Insurance**: Basic insurance is included with every rental. An excess, conditions and exclusions apply; see the app and Section 8 of the Terms.
 - **Driving area**: Drive within the UAE and end the rental in a permitted zone in the city where the trip started. Check the app for current service areas.
 - **Eligibility**: Identity and driving-licence verification are required. Full eligibility requirements are in the Terms; holding a licence alone does not guarantee approval.
 - **Support**: The in-app Support Chat is the primary support channel. Email: support@drigo.com. DRIGO does not offer walk-in customer service.
