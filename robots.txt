@@ -1,5 +1,5 @@
 # https://drigo.com/robots.txt
-# DRIGO — Car rental & car sharing in Dubai and Sharjah, UAE
+# DRIGO — Car rental & car sharing in Dubai, UAE
 
 User-agent: *
 Allow: /

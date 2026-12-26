@@ -13,8 +13,8 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drigo.com/"/>
     <image:image>
       <image:loc>https://drigo.com/assets/images/og-image.png</image:loc>
-      <image:title>DRIGO — Car rental and car sharing app in Dubai and Sharjah</image:title>
-      <image:caption>Rent a car near you in Dubai or Sharjah with DRIGO</image:caption>
+      <image:title>DRIGO — Car rental and car sharing app in Dubai</image:title>
+      <image:caption>Rent a car near you in Dubai with DRIGO</image:caption>
     </image:image>
   </url>
 
@@ -27,7 +27,7 @@
 
   <url>
     <loc>https://drigo.com/privacy</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="en-AE" href="https://drigo.com/privacy"/>
@@ -37,7 +37,7 @@
 
   <url>
     <loc>https://drigo.com/privacy-ar</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="en-AE" href="https://drigo.com/privacy"/>

@@ -1,7 +1,7 @@
 {
-  "name": "DRIGO — Car Rental & Car Sharing in Dubai & Sharjah",
+  "name": "DRIGO — Car Rental & Car Sharing in Dubai",
   "short_name": "DRIGO",
-  "description": "Rent a car near you in Dubai or Sharjah in minutes. No deposit, no hidden fees, fuel and insurance included.",
+  "description": "Rent a car near you in Dubai in minutes. No deposit, no hidden fees, fuel and insurance included.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
